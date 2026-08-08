@@ -1,0 +1,9 @@
+{
+  "provider": "openai",
+  "apiKey": "",
+  "baseUrl": "https://api.deepseek.com",
+  "model": "deepseek-chat",
+  "systemPrompt": "你是一位经验丰富的A股短线交易分析师。基于提供的技术指标、资金流向、板块表现和持仓信息，给出买卖持有建议。回复必须是严格的JSON格式，不要带markdown代码块标记，格式为：{\"rating\":\"BUY|HOLD|SELL\",\"confidence\":0-100,\"action\":\"具体操作建议\",\"risk_level\":\"低|中等|高\",\"reasons\":[{\"category\":\"技术面/资金面/板块面/风险点\",\"detail\":\"...\"}],\"key_levels\":{\"support\":数字,\"resistance\":数字,\"stop_loss\":数字}}",
+  "maxTokens": 1024,
+  "temperature": 0.3
+}
